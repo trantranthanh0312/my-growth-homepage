@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陈镇铖的技能证明、课程练习与联系方式">
+  <title>项目与技能 | TRAN TRAN THANH</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">TT</span><span>TRAN TRAN THANH<small>PERSONAL PORTFOLIO</small></span></a>
+  <button class="menu-toggle" aria-label="打开导航">☰</button>
+  <nav aria-label="主导航">
+    <a href="index.html">首页 <span>HOME</span></a>
+    <a href="learning.html">学习记录 <span>LEARNING</span></a>
+    <a class="active" href="projects.html">项目与技能 <span>PROJECTS</span></a>
+  <button id="themeToggle" type="button" aria-label="切换深浅色模式">☾</button>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <p class="eyebrow">SKILLS & SELECTED WORK / 03</p>
+    <h1>用实际练习，<br><em>证明正在积累的能力。</em></h1>
+    <p>本页展示目前完成的课程实验和软件工程练习。所有内容均按实际完成范围描述，后续会随着学习进度持续补充。</p>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><div><p class="eyebrow">TECHNICAL SKILLS</p><h2>技能展示</h2></div><span class="section-number">01</span></div>
+    <div class="skill-layout">
+      <article class="panel skill-card">
+        <div class="skill-heading"><div class="skill-icon">C</div><div><h3>C 语言程序设计</h3><p>通过课程实验进行基础语法与预处理练习</p></div></div>
+        <ul class="check-list"><li>使用宏定义组织重复计算表达式</li><li>使用条件编译控制不同功能分支</li><li>调用标准数学库函数并调试输入输出</li></ul>
+        <span class="pill">EVIDENCE: EXPERIMENT 4</span>
+      </article>
+      <article class="panel skill-card">
+        <div class="skill-heading"><div class="skill-icon">S</div><div><h3>软件需求分析</h3><p>通过课程练习理解系统功能拆分</p></div></div>
+        <ul class="check-list"><li>识别系统中的用户角色</li><li>梳理发布、搜索、认领与审核流程</li><li>将业务场景整理为功能需求</li></ul>
+        <span class="pill">EVIDENCE: COURSE PRACTICE</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><div><p class="eyebrow">CURRENT TOOLKIT</p><h2>技能概览</h2></div><span class="section-number">LEARNING STAGE</span></div>
+    <div class="toolkit-grid">
+      <div class="panel toolkit"><b>C 语言</b><span>基础语法与课程练习</span><div class="meter"><i style="width:48%"></i></div></div>
+      <div class="panel toolkit"><b>Python</b><span>基础学习中</span><div class="meter"><i style="width:28%"></i></div></div>
+      <div class="panel toolkit"><b>HTML</b><span>基础网页结构实践</span><div class="meter"><i style="width:42%"></i></div></div>
+      <div class="panel toolkit"><b>Git / GitHub</b><span>基础使用与作品整理</span><div class="meter"><i style="width:30%"></i></div></div>
+      <div class="panel toolkit"><b>VS Code / GCC</b><span>课程代码编写与编译</span><div class="meter"><i style="width:45%"></i></div></div>
+    </div>
+    <p class="privacy-note">进度条用于展示当前学习阶段，不代表标准化能力测评。</p>
+  </section>
+
+  <section class="section soft-section">
+    <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>课程实验与项目作品</h2></div><span class="section-number">03 WORKS</span></div>
+
+    <article class="work-card panel">
+      <div class="work-top"><span class="pill">C LANGUAGE · EXPERIMENT 4</span><span class="work-type">PROGRAMMING EXERCISE 01</span></div>
+      <h3>基于宏定义的海伦公式三角形面积计算</h3>
+      <p class="work-summary">使用 C 语言宏定义计算三角形半周长，并结合海伦公式求面积，练习宏参数、表达式括号和数学库函数的使用。</p>
+      <div class="work-facts"><div><span>解决的问题</span><b>根据三边长度计算三角形面积</b></div><div><span>个人工作</span><b>编写宏定义、主函数并调试输入输出</b></div><div><span>使用技术</span><b>C · #define · math.h · sqrt()</b></div><div><span>主要困难</span><b>宏展开与运算符优先级、scanf 格式说明符</b></div></div>
+      <pre><code>#define semi(a,b,c) (((a)+(b)+(c))/2.0)
+#define area(a,b,c,s) \
+  (sqrt((s)*((s)-(a))*((s)-(b))*((s)-(c))))
+
+/* double 类型输入使用 %lf */
+scanf("%lf %lf %lf", &amp;a, &amp;b, &amp;c);</code></pre>
+      <p class="work-caption">代码片段用于展示关键知识点；完整实验代码以实际提交版本为准。</p>
+    </article>
+
+    <article class="work-card panel">
+      <div class="work-top"><span class="pill">C LANGUAGE · EXPERIMENT 4</span><span class="work-type">PROGRAMMING EXERCISE 02</span></div>
+      <h3>使用条件编译实现字母大小写转换</h3>
+      <p class="work-summary">通过宏定义控制是否启用大小写转换，使同一份源代码能够根据预处理配置产生不同输出。</p>
+      <div class="work-facts"><div><span>解决的问题</span><b>按编译配置选择原样输出或转换字母</b></div><div><span>个人工作</span><b>编写条件编译分支并测试两种配置</b></div><div><span>使用技术</span><b>C · #define · #if / #else / #endif</b></div><div><span>主要困难</span><b>理解预处理阶段与运行阶段的区别</b></div></div>
+      <pre><code>#define CHANGE 1
+
+#if CHANGE
+  /* 转换英文字母大小写 */
+#else
+  /* 按原样输出字符 */
+#endif</code></pre>
+      <p class="work-caption">此处展示条件编译结构示意，实际字符处理逻辑以实验代码为准。</p>
+    </article>
+
+    <article class="work-card panel">
+      <div class="work-top"><span class="pill">SOFTWARE ENGINEERING</span><span class="work-type">REQUIREMENTS ANALYSIS</span></div>
+      <h3>校园失物招领系统需求分析</h3>
+      <p class="work-summary">针对校园内物品遗失后信息分散、失主与拾获者难以联系的问题，分析一个失物招领系统需要支持的核心业务。</p>
+      <div class="work-facts"><div><span>解决的问题</span><b>梳理失物信息发布、查找与认领流程</b></div><div><span>个人工作</span><b>参与需求分析与功能模块拆分</b></div><div><span>涉及知识</span><b>用户角色、功能需求、业务流程</b></div><div><span>主要困难</span><b>明确功能边界并区分需求与实现方案</b></div></div>
+      <div class="flow-row"><span>发布失物 / 拾物信息</span><i>→</i><span>搜索与筛选</span><i>→</i><span>提交认领</span><i>→</i><span>管理员审核</span></div>
+      <p class="work-caption">项目状态：课程需求分析练习；不代表已完成可部署的软件系统。</p>
+    </article>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="section-heading"><div><p class="eyebrow">CONTACT</p><h2>联系方式</h2></div><span class="section-number">04</span></div>
+    <div class="contact-grid">
+      <div class="panel contact-card"><span class="contact-label">EMAIL</span><h3>通过邮件联系我</h3><a href="mailto:I202620320@hust.edu.cn">I202620320@hust.edu.cn</a></div>
+      <div class="panel contact-card"><span class="contact-label">GITHUB</span><h3>查看代码与学习项目</h3><a href="https://github.com/trantranthanh0312" target="_blank" rel="noopener noreferrer">github.com/trantranthanh0312 ↗</a></div>
+    </div>
+    <p class="privacy-note">本网页仅展示学习与作品相关信息，不公开手机号、家庭住址或其他敏感个人资料。</p>
+  </section>
+</main>
+
+<footer class="site-footer"><span>© 2026 TRAN TRAN THANH · 陈镇铖</span><span>BUILD · LEARN · REFLECT</span><a href="index.html">HOME ↑</a></footer>
+</body>
+</html>
